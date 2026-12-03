@@ -12,7 +12,7 @@
 ### My latest blog posts:
 
 <!-- BLOG-POST-LIST:START -->
-- [Benchmarks vs. the Bank](https://www.cesarsotovalero.net/blog/benchmarks-vs-the-bank.html)
+- [AI Benchmarks vs. Humans at the Bank](https://www.cesarsotovalero.net/blog/ai-benchmarks-vs-humans-at-the-bank.html)
 - [Your Model Is a Dependency](https://www.cesarsotovalero.net/blog/your-model-is-a-dependency.html)
 - [Teaching Financial AI Agents to Say “I Don’t Know”](https://www.cesarsotovalero.net/blog/teaching-financial-ai-to-say-i-dont-know.html)
 - [Reading Financial Documents with AI](https://www.cesarsotovalero.net/blog/reading-financial-documents-with-ai.html)
